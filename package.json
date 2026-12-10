@@ -1,0 +1,10 @@
+{
+  "name": "maru-gamtu-pustak",
+  "version": "1.0.0",
+  "description": "Website for Maru Gamtu Pustak – Children's Book Talk by Vidhyabharati Foundation",
+  "scripts": {
+    "start": "npx --yes http-server . -p 8000 -c-1 -o"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
